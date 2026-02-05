@@ -1,8 +1,22 @@
 # Auto detect text files and perform LF normalization
-public class Act2{
+public class MallSystemm {
+    private Mall mall; 
 
-    public static void main (String[] args){
+    public MallSystemm() {
+      
+        Customer shopper = new Customer("Alice");
+
         
+        this.mall = new Mall("Cyber Plaza", shopper);
+    }
+
+    public void start() {
+        mall.operate();
+    }
+
+    public static void main(String[] args) {
+        MallSystemm app = new MallSystemm();
+        app.start();
     }
 }
 * text=auto
