@@ -1,2 +1,17 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+public class Cashier {
+    private String status;
+
+    public Cashier(String status) {
+        this.status = status;
+    }
+
+    public String processPayment() {
+        return "Payment processed.";
+    }
+
+    public String printReceipt() {
+        return "Receipt printed.";
+    }
+}
